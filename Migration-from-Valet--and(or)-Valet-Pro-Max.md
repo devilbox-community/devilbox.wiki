@@ -24,6 +24,7 @@ cp env-example .env
 cp compose/docker-compose.override.yml-magento2 docker-compose.override.yml
 echo "export DEVILBOX_CONTAINERS=\"bind httpd php php74 php81 php82 mysql redis elastic\"" >> ~/.zprofile
 echo "export DEVILBOX_PATH=\"$HOME/Workspace\"" >> ~/.zprofile
+source ~/.zprofile
 ```
 
 # Migrate existing project of Valet
