@@ -45,3 +45,42 @@ cd ~/Workspace
 ./dvl.sh up   # for relating up/down/restart commands, see ./dvl help
 ./dvl.sh init # use this to initialize a totally new project
 ```
+
+# Workspace Structure
+
+```bash
+Workspace
+├── data
+│   ├── www
+│   │   ├── appName1                    # https://appName1.lvh.me (default TLD) - if using using nginx
+│   │   │   ├── .devilbox
+│   │   │   │   ├── backend.cfg
+│   │   │   │   └── nginx.yml
+│   │   ├── appName2                    # https://appName2.lvh.me (default TLD) - if using Apache 2.2
+│   │   │   ├── .devilbox
+│   │   │   │   ├── backend.cfg
+│   │   │   │   └── apache22.yml
+│   │   └── appName3                    # https://appName3.lvh.me (default TLD) - if using Apache 2.4
+│   │   │   ├── .devilbox
+│   │   │   │   ├── backend.cfg
+│   │   │   │   └── apache24.yml
+├── log
+│   ├── nginx-stable
+│   │   ├── defaultlocalhost-access.log
+│   │   ├── defaultlocalhost-error.log
+│   │   ├── <project-name>-access.log    # Each project has its own access log
+│   │   ├── <project-name>-error.log     # Each project has its own error log
+│   ├── php-fpm-7.4
+│   │   ├── php-fpm.access
+│   │   └── php-fpm.error
+├── cfg
+│   ├── php-fpm-7.4
+│   │   ├── admin.conf
+│   │   └── www_server.conf
+│   ├── php-ini-8.1
+│   │   ├── memory_limits.ini
+│   │   ├── xdebug.ini
+│   │   └── timeouts.ini
+└── entrypoint.d
+    └── elasticsearch-plugins.sh         # Custom docker-entrypoint file, add more file here if you have to do so
+```
