@@ -45,6 +45,9 @@ ln -snf ../../Sites www
 cd ~/Workspace
 ./dvl.sh up   # for relating up/down/restart commands, see ./dvl help
 ./dvl.sh init # use this to initialize a totally new project
+
+# Use the following commands if want to use dvl.sh globally
+ln -snf ~/Workspace/dvl.sh /opt/homebrew/dvl
 ```
 
 # Workspace Structure
