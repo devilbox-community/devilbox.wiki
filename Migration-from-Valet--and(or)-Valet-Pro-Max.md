@@ -2,9 +2,9 @@ This article will demonstrate steps-by-steps how to migrate from Valet+ and/or V
 
 # Prerequisites (choose one)
 
-* OrbStack (Highly Recommended for best performance on macOS)
-* Docker Desktop (virtioFS must be chosen)
-* Colina
+* [OrbStack](https://orbstack.dev/download) (Highly Recommended for best performance on macOS)
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/) (virtioFS must be chosen)
+* [Colima](https://github.com/abiosoft/colima) (Free & OpenSource)
 
 # Stop all Valet service(s)
 ```bash
