@@ -1,1 +1,1 @@
-Welcome to the devilbox wiki!
+The Devilbox is a versatile and highly customisable zero-conf PHP Docker stack supporting LEMP (or LAMP) and/or MEAN as well as Websockets, Node, Python and Golang via automated Reverse Proxy integration.
