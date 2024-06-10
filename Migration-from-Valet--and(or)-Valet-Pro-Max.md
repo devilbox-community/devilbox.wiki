@@ -39,15 +39,22 @@ ln -snf ../../Sites www
 # ln -snf ~/Sites www
 ```
 
-# Usage
+# Example Usages
 
 ```bash
 cd ~/Workspace
-./dvl.sh up   # for relating up/down/restart commands, see ./dvl help
-./dvl.sh init # use this to initialize a totally new project
+./dvl.sh up             # to start all containers defined in DEVILBOX_CONTAINERS; for other docker-compose related commands, check ./dvl help
+./dvl.sh init           # use this to initialize a new project
+./dvl.sh shell          # access the PHP container
+./dvl.sh shell php82    # access PHP 8.2 container
+./dvl.sh exec "cd /shared/httpd/project1; bin/magento setup:upgrade"
 
-# Use the following commands if want to use dvl.sh globally
+# Use the following command if want to use dvl.sh globally
 ln -snf ~/Workspace/dvl.sh /opt/homebrew/dvl
+
+# From now on dvl is usable anywhere on host machine
+# host > cd ~/Workspace/data/www/project1
+# host > dvl restart 
 ```
 
 # Workspace Structure
