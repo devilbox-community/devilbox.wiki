@@ -1,1 +1,0 @@
-This article will demonstrate steps-by-steps how to migrate from Valet+ and/or Valet Pro Max to DevilBox.
