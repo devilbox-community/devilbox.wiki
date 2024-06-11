@@ -31,6 +31,7 @@ cp compose/docker-compose.override.yml-magento2 docker-compose.override.yml
 echo "export DEVILBOX_CONTAINERS=\"bind httpd php php74 php81 php82 mysql redis elastic\"" >> ~/.zprofile
 echo "export DEVILBOX_PATH=\"$HOME/Workspace\"" >> ~/.zprofile
 source ~/.zshrc # if using Oh-my-Zsh: omz reload
+docker-compose up && docker-compose down
 ```
 
 # Update UID/GID for enrolled user macOS
