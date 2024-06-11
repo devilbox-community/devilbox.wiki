@@ -6,10 +6,15 @@ This article will demonstrate steps-by-steps how to migrate from Valet+ and/or V
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/) (virtioFS must be chosen)
 * [Colima](https://github.com/abiosoft/colima) (Free & OpenSource)
 
-# Stop all Valet service(s)
+# Stop all Valet/Brew service(s)
 ```bash
-valet(-pro) stop
-valet(-pro) stop --dnsmasq
+valet(-pro) stop #
+valet(-pro) stop # --dnsmasq if using Valet Pro Max
+
+# If not using Valet
+brew services ls
+brew services stop <service_name>
+sudo brew services stop <service_name>
 
 # valet-pro is only available for Valet Pro Max users. Use valet if you are still using Valet/Valet+.
 ```
@@ -25,6 +30,14 @@ cp compose/docker-compose.override.yml-magento2 docker-compose.override.yml
 echo "export DEVILBOX_CONTAINERS=\"bind httpd php php74 php81 php82 mysql redis elastic\"" >> ~/.zprofile
 echo "export DEVILBOX_PATH=\"$HOME/Workspace\"" >> ~/.zprofile
 source ~/.zshrc # if using Oh-my-Zsh: omz reload
+```
+
+# Update UID/GID for enrolled user macOS
+
+By default
+
+```bash
+
 ```
 
 # Migrate existing project of Valet
