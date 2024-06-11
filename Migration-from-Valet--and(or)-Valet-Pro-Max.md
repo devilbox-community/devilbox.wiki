@@ -1,6 +1,6 @@
 This article will demonstrate steps-by-steps how to migrate from Valet+ and/or Valet Pro Max to DevilBox.
 
-# Prerequisites (choose one)
+# Prerequisites (choose one ONLY)
 
 * [OrbStack](https://orbstack.dev/download) (Highly Recommended for best performance on macOS)
 * [Docker Desktop](https://www.docker.com/products/docker-desktop/) (virtioFS must be chosen)
@@ -8,8 +8,9 @@ This article will demonstrate steps-by-steps how to migrate from Valet+ and/or V
 
 # Stop all Valet/Brew service(s)
 ```bash
-valet(-pro) stop #
-valet(-pro) stop # --dnsmasq if using Valet Pro Max
+valet(-pro) stop
+valet(-pro) stop dnsmasq          # only if using Valet Pro Max
+sudo brew services stop dnsmasq   # only if not using Valet Pro Max
 
 # If not using Valet
 brew services ls
@@ -34,11 +35,14 @@ source ~/.zshrc # if using Oh-my-Zsh: omz reload
 
 # Update UID/GID for enrolled user macOS
 
-By default
+By default, user ID (UID) & user group ID (GID) will be 1000. However, in some specific scenarios, these IDs might be different.
 
 ```bash
-
+host> id -u     # find user ID
+host> id -g     # find group ID
 ```
+
+Update the IDs you've seen on the terminal into `.env` file `NEW_UID=` and `NEW_GID=`.
 
 # Migrate existing project of Valet
 
