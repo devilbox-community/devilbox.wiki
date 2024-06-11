@@ -67,7 +67,7 @@ cd ~/Workspace
 ./dvl.sh exec "cd /shared/httpd/project1; bin/magento setup:upgrade"
 
 # Use the following command if want to use dvl.sh globally
-ln -snf ~/Workspace/dvl.sh /opt/homebrew/dvl
+ln -snf ~/Workspace/dvl.sh /opt/homebrew/bin/dvl
 
 # From now on dvl is usable anywhere on host machine
 # host > cd ~/Workspace/data/www/project1
