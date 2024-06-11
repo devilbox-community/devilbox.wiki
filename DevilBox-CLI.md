@@ -11,7 +11,7 @@ cd ~/Workspace
 
 Create parent entry for the application
 
-![Screen Shot 2024-06-11 at 12 12 01](https://github.com/devilbox-community/devilbox/assets/3891429/eb263e73-7a04-496e-ac25-990bce8bba96)
+![Screen Shot 2024-06-11 at 12 12 01](https://github.com/devilbox-community/devilbox/assets/3891429/9ac9b21f-4f08-4ac3-a2de-1e6498d177f0)
 
 Initialize store view, different websites (symlink to the parent one)
 
