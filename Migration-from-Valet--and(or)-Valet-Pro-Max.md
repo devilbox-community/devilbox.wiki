@@ -75,6 +75,24 @@ ln -snf ~/Workspace/dvl.sh /opt/homebrew/bin/dvl
 # host > dvl restart 
 ```
 
+# Import Certificate Authority into Keychain
+
+To see a valid HTTPS of Devilbox domains, we will need to import the `devilbox-ca.crt` file inside `ca/` directory into Keychain Acess.
+
+Open your Keychain Access app, select System on left panel. Import new item
+
+![Screen Shot 2024-06-11 at 11 08 39](https://github.com/devilbox-community/devilbox/assets/3891429/5447c6e2-e68e-448d-9a3a-5639c816da6e)
+
+Find the new DevilBox CA, right click and select Get Info
+
+![Screen Shot 2024-06-11 at 11 09 18](https://github.com/devilbox-community/devilbox/assets/3891429/8c2fc2fb-1f76-4cfc-afcc-a0fc8f66c951)
+
+Select Always Trust, then enter your password again
+
+![Screen Shot 2024-06-11 at 11 09 58](https://github.com/devilbox-community/devilbox/assets/3891429/3b588457-123a-4622-a98d-5f3ad134a945)
+
+From now on the HTTPS will be a valid one.
+
 # Workspace Structure
 
 ```bash
