@@ -84,6 +84,10 @@ Workspace
 │   │   │   ├── .devilbox
 │   │   │   │   ├── backend.cfg
 │   │   │   │   └── nginx.yml
+│   │   │   ├── src                     # Bitbucket repository will be pulled into this directory
+│   │   │   │   ├── app
+│   │   │   │   ├── ...
+│   │   │   │   └── generated
 │   │   ├── appName2                    # https://appName2.lvh.me (default TLD) - if using Apache 2.2
 │   │   │   ├── .devilbox
 │   │   │   │   ├── backend.cfg
