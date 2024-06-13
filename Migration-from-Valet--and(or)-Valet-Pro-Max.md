@@ -62,7 +62,7 @@ ln -snf ../../Sites www
 ```bash
 cd ~/Workspace
 ./dvl.sh up             # to start all containers defined in DEVILBOX_CONTAINERS; for other docker-compose related commands, check ./dvl help
-./dvl.sh init           # use this to initialize a new project
+./dvl.sh init           # use this to initialize a new project; https://github.com/devilbox-community/devilbox/wiki/DevilBox-CLI
 ./dvl.sh shell          # access the PHP container
 ./dvl.sh shell php82    # access PHP 8.2 container
 ./dvl.sh exec "cd /shared/httpd/project1; bin/magento setup:upgrade"
