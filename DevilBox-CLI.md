@@ -30,4 +30,4 @@ cd ~/Workspace
 ./dvl.sh sync-env
 ```
 
-Demo: https://asciinema.org/a/710897
+[![asciicast](https://asciinema.org/a/710897.svg)](https://asciinema.org/a/710897)
